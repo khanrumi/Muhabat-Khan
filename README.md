@@ -502,9 +502,8 @@ npm run build            # Compile TypeScript
 # Database
 npm run test:connection     # Test database connection
 npm run migration:generate  # Generate migration
-npm run migration:run       # Run migrations
-npm run migration:revert    # Revert last migration
-
+npm run migration:run       # 
+npm run migration:revert    # 
 # Code Quality
 npm run lint             # Run ESLint
 npm run lint:fix         # Fix ESLint issues
